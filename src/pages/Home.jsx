@@ -2,14 +2,16 @@ import { Link } from "react-router-dom";
 import { useHotels } from "../context/HotelContext";
 import Loader from "../components/Loader";
 import HotelCard from "../components/HotelCard";
+import HotelCardSkeleton from "../components/HotelCardSkeleton";
 
 export default function Home() {
   const { hotels, loading } = useHotels();
 
+
   if (loading) return <Loader />;
 
   return (
-    <>
+    <div className="min-h-screen bg-white dark:bg-gray-900 text-black dark:text-white">
       <section className="bg-blue-700 text-white">
         <div className="max-w-7xl mx-auto py-28 px-6">
           <h1 className="text-6xl font-bold">
@@ -43,6 +45,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-    </>
+    </div>
   );
 }

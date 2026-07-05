@@ -8,6 +8,7 @@ import Hotels from "./pages/Hotels";
 import HotelDetails from "./pages/HotelDetails";
 import Booking from "./pages/Booking";
 import NotFound from "./pages/NotFound";
+import Wishlist from "./pages/Wishlist";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/hotel/:id" element={<HotelDetails />} />
         <Route path="/booking" element={<Booking />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/wishlist" element={<Wishlist />} />
       </Routes>
 
       <Footer />

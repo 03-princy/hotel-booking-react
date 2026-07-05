@@ -9,4 +9,10 @@ export const getHotels = async () => {
   return res.data.data;
 };
 
+export const getHotelById = async (id) => {
+  const res = await API.get(`/hotels/`);
+  const hotel = res.data.data.find((h) => h.id == id);
+  return hotel;
+};
+
 export default API;
